@@ -7,7 +7,7 @@ const STARTED = Date.now();
 
 const TOYS = [
   { id: 1, name: "Laser Pointer 3000", price: 9.99, emoji: "🔴" },
-  { id: 2, name: "Feather Wand", price: 6.5, emoji: "🪶" },
+  { id: 2, name: "Feather Wand", price: 7.0, emoji: "🪶" },
   { id: 3, name: "Cardboard Castle", price: 24.0, emoji: "🏰" },
   { id: 4, name: "Catnip Mouse", price: 4.25, emoji: "🐭" },
 ];
