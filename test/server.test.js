@@ -5,7 +5,7 @@ const { createServer, TOYS } = require("../server");
 let server, base;
 before(async () => {
   server = createServer();
-  await new Promise(r => server.listen(0, r));
+  await new Promise((r) => server.listen(0, r));
   base = `http://127.0.0.1:${server.address().port}`;
 });
 after(() => server.close());
