@@ -12,7 +12,7 @@ after(() => server.close());
 
 test("GET /health says ok", async () => {
   const res = await fetch(base + "/health");
-  assert.equal(res.status, 201);
+  assert.equal(res.status, 200);
   const body = await res.json();
   assert.equal(body.status, "ok");
   assert.equal(body.app, "catshop-mini");
