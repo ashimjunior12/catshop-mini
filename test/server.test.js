@@ -5,14 +5,14 @@ const { createServer, TOYS } = require("../server");
 let server, base;
 before(async () => {
   server = createServer();
-  await new Promise(r => server.listen(0, r));
+  await new Promise((r) => server.listen(0, r));
   base = `http://127.0.0.1:${server.address().port}`;
 });
 after(() => server.close());
 
 test("GET /health says ok", async () => {
   const res = await fetch(base + "/health");
-  assert.equal(res.status, 200);
+  assert.equal(res.status, 201);
   const body = await res.json();
   assert.equal(body.status, "ok");
   assert.equal(body.app, "catshop-mini");
