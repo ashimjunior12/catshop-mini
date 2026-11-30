@@ -31,4 +31,4 @@ jobs:
         run: npm test
 
       - name: Build docker image
-        run: docker build -t my-app:${{github.sha}}
+        run: docker build -t my-app:${{github.sha}} .
