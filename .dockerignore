@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+**/dist
+**/build
+README.md
+docs/
