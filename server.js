@@ -10,6 +10,8 @@ const TOYS = [
   { id: 2, name: "Feather Wand", price: 7.0, emoji: "🪶" },
   { id: 3, name: "Cardboard Castle", price: 24.0, emoji: "🏰" },
   { id: 4, name: "Catnip Mouse", price: 4.25, emoji: "🐭" },
+  { id: 5, name: "Jingle Ball", price: 5.5, emoji: "🔔" },
+  { id: 6, name: "Cozy Cat Bed", price: 32.99, emoji: "🛏️" },
 ];
 
 function send(res, status, body, type, extra = {}) {
